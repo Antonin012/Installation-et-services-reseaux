@@ -1,0 +1,19 @@
+input-files:
+  - src/rapport.md
+metadata: 
+  title: Rapport intermédiaire
+  subtitle:
+  date: "Février 2025"
+  author:
+  - Antonin Marouzé
+  - Lucas Couraudon
+  - Jules Neuville
+  - Jonas Facon
+  abstract:
+  encoding: "UTF-8"
+  link-citations: true
+  keywords:
+  bibliography:
+  lang: fr
+toc : true
+number-sections: true
