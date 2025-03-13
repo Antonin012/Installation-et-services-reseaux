@@ -14,7 +14,7 @@ L'objectif de cette SAÉ est d'installer et de configurer un système d'exploita
 
 La machine virtuelle est basée sur Debian 12 (Bookworm) en version ARM64. Elle est équipée de **2 Go de RAM** et de **2 processeurs virtuels**.
 
-[<img src="../assets/neofetch.png" alt="Spécifications système de la machine"  width="500"/>]
+![neofetch de la machine virtuel](./assets/neofetch.png)
 
 ## Configuration logicielle de la machine
 
@@ -78,7 +78,7 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 2. Quelle est la configuration réseau utilisée par défaut ?
    NAT
 
-![Mode d'accés réseau]( ../assets/ModeD'accés.png)
+![Mode d'accés réseau]( ./assets/ModeD'accés.png)
 
 3. Quel est le nom du fichier XML contenant la configuration de votre machine ?
    "sae203.vbox-prev"
@@ -305,11 +305,12 @@ s Git (privée/publique)
 
    2. Comment faire pour mettre à jour le binaire de votre service sans devoir tout reconfigurer ? 
 
+
 ## Retours de Monsieur
-   - &#9744; redimensionner en markdown les images 
-   - &#9744; modifier le makefile et le readme pour l'installation de pandoc
-   - &#9744; numauto pour les titres 
-   - &#9744; plusieur fichier fusionner par pandoc plutot qu'un seul
-   - &#9745; affichage des liens UNIFORMES
-   - &#9744; ajouter des foot notes
-   - &#9745; citation de commandes
+   - [ ]redimensionner en markdown les images 
+   - [x] modifier le makefile et le readme pour l'installation de pandoc
+   - [ ] numauto pour les titres 
+   - [ ] plusieur fichier fusionner par pandoc plutot qu'un seul
+   - [x]affichage des liens UNIFORMES
+   - [ ] ajouter des foot notes
+   - [x]citation de commandes

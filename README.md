@@ -11,6 +11,15 @@ SAÉ S2.03
 # Présentation 
 Cette SAÉ a pour objectif l'installation d'un système d'exploitation serveur (Debian), la configuration de celle-ci, ainsi que l'installation d'un serveur Git (Gitea).
 
+# Installation de Pandoc et des dépendances (Debian)  
+
+Avant de générer la documentation, assurez-vous que **Pandoc** et ses dépendances sont installés :  
+
+```bash
+sudo apt update
+sudo apt install -y pandoc texlive texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-lang-french texlive-bibtex-extra biber && echo "✅ Pandoc et toutes les dépendances sont en place."
+```
+
 # Génération de la documentation
 
 ## En utilisant Make
