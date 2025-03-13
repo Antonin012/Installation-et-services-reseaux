@@ -14,7 +14,7 @@ clean:
 
 pdf: prerequisites-pdflatex 
 	@echo "Génération de rapport.pdf"
-	@pandoc --defaults=config.yaml -o dist/rapport.pdf&& echo "✅ Génération de rapport.pdf réussie"
+	@pandoc --defaults=config.yaml -o dist/rapport.pdf && echo "✅ Génération de rapport.pdf réussie"
 
 html: prerequisites 
 	@echo "Génération de rapport.html"

@@ -12,9 +12,9 @@ L'objectif de cette SAÉ est d'installer et de configurer un système d'exploita
 
 ## Spécifications de la machine
 
-La machine virtuelle est basée sur Debian 12 (Bookworm) en version ARM64. Elle est équipée de **2 Go de RAM** et de **2processeurs virtuels**.
+La machine virtuelle est basée sur Debian 12 (Bookworm) en version ARM64. Elle est équipée de **2 Go de RAM** et de **2 processeurs virtuels**.
 
-![Spécifications système de la machine](assets/neofetch.png)
+[<img src="../assets/neofetch.png" alt="Spécifications système de la machine"  width="500"/>]
 
 ## Configuration logicielle de la machine
 
@@ -66,19 +66,19 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 
 À ce jour, le dernier nom de code officiellement annoncé est **Duke** *(le motard)*. Sa date de sortie n'a pas encore été annoncée, et il n'est même pas encore en production. Il a été annoncé le **22 janvier 2025** et correspondra à la version **15** de Debian. *([Debian Wiki](https://wiki.debian.org/fr/DebianDuke))*
 
-## 2 - Préparation d'une machine virtuelle Debian
+##  - Préparation d'une machine virtuelle Debian
 
-### 2.2 - préparation de la machine virtuelle
+###  - préparation de la machine virtuelle
 
 1. Que signifie “64-bit” dans “Debian 64-bit” ?
-   Il signifie que l'architecture de ce Debian utilise 64 bits/8 octets
+   Il signifie que l'architecture de ce Debian utilise 64 bits/8 octets 
+   *([Umvie](https://umvie.com/difference-entre-34-bits-et-64-bits-tout-ce-que-vous-devez-savoir/))*
    
-   <https://umvie.com/difference-entre-34-bits-et-64-bits-tout-ce-que-vous-devez-savoir/>
 
 2. Quelle est la configuration réseau utilisée par défaut ?
    NAT
 
-![Mode d'accés réseau](assets/ModeD'accés.png)
+![Mode d'accés réseau]( ../assets/ModeD'accés.png)
 
 3. Quel est le nom du fichier XML contenant la configuration de votre machine ?
    "sae203.vbox-prev"
@@ -87,13 +87,12 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
    
    On peut le modifier dans le fichier config.xml, il suffit alors de modifier le nombre de processeurs.
 
-### 2.3 - Installation de l'OS
+###  - Installation de l'OS
 
 1. Qu’est-ce qu’un fichier iso bootable ?
 
-   c'est un fichier qui contient l'image d'un système d'exploitation servant a installer ledit système sur une partition vide
+   c'est un fichier qui contient l'image d'un système d'exploitation servant a installer ledit système sur une partition vide *([Ionos_DigitalGuide](https://www.ionos.fr/digitalguide/serveur/know-how/quest-ce-quun-fichier-iso/))*
 
-   <https://www.ionos.fr/digitalguide/serveur/know-how/quest-ce-quun-fichier-iso/>
 2. Qu’est-ce que MATE ? GNOME ?
 
    Ce sont des environnement de bureaux graphique
@@ -109,12 +108,11 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 5. Qu’est-ce qu’un serveur mandataire ?
 
    Un serveur mandataire (ou serveur Proxy) est ce qui sert d’intermédiaire entre un serveur web et notre ordinateur, il s'y connecte en utilisant sa propre adresse IP protégeant la notre. De plus il s'occupe de faire du tri dans les demande d'accès a notre ordinateur éliminant les demandes douteuse et les menaces potentiel
+   *([Futura-Sciences](https://www.futura-sciences.com/tech/definitions/internet-proxy-488/))*
 
-   <https://www.futura-sciences.com/tech/definitions/internet-proxy-488/>
+## - Préparation du système
 
-## 3 - Préparation du système
-
-### 3.1 - Accès sudo pour *user*
+### - Accès sudo pour *user*
 
 1. Ajouter User a sudo
 
@@ -124,7 +122,7 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 
    `grep "user" /etc/group`
 
-### 3.2 - Installation des suppléments invités
+### - Installation des suppléments invités
 
 1. Quel est la version du noyau Linux utilisé par votre VM ? N’oubliez pas, comme pour toutes les questions, de justifier votre réponse. ?
 
@@ -148,9 +146,9 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 
      La commande `mount` est utilisée pour attacher un système de fichiers à un répertoire spécifique dans l’arborescence du système Linux. Cela permet de rendre accessible un disque dur, une clé USB, un partage réseau ou toute autre ressource de stockage dans le système de fichiers.
 
-## 4 - À propos de la distribution Debian
+## - À propos de la distribution Debian
 
-### 4.2 - Quelques Questions
+### - Quelques Questions
 
 1. Qu’est-ce que le Projet Debian ? D’où vient le nom Debian ?
 
@@ -222,24 +220,24 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 
 # Étude applications clientes
 
-## 5. Les interfaces graphiques pour Git
+##  Les interfaces graphiques pour Git
 
    1. *Preliminaire* 
    - Qu’est-ce que le logiciel gitk ? Comment se lance-t-il ?
 
       Gitk est un navigateur de dépôt graphique, le premier de son genre. Il permet d'explorer et de visualiser l'historique d'un dépôt.
 
-      Pour le lancer il suffit de taper cette commande en étant dans le dépot git souhaitait : "gitk"
+      Pour le lancer il suffit de taper cette commande en étant dans le dépot git souhaitait : `gitk`
       
-      ![Interface principale Gitk](assets/gitk.png)
+      ![Interface principale Gitk](assets/gitk.png){width=300 height=200}
    
    - Qu’est-ce que le logiciel git-gui ? Comment se lance-t-il ?
 
       Git-gui permet d'apporter des modifications en effectuant de nouveaux commits, en modifiant les commits existants, en créant des brancheset en effectuant des fusions locales. Contrairement à gitk, l'interface utilisateur de git se concentre sur la génération de commits et l'annotation de fichiers uniques et n'affiche pas l'historique du projet.
 
-      Pour le lancer il suffit de taper cette commande en étant dans le dépot git souhaitait : "git gui"
+      Pour le lancer il suffit de taper cette commande en étant dans le dépot git souhaitait : `git gui`
       
-      ![Interface principale GitGui](assets/GitGui.png)
+      ![Interface principale GitGui](assets/GitGui.png){width=300 height=200}
 
    2. *Comparons*
 
@@ -249,11 +247,11 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
 
       J'ai choisi Ungit pour son interface en schéma qui est clair et facile à comprendre cela permet une meilleur visualitation.
       
-      ![Interface principale Ungit](assets/Ungit.png)
+      ![Interface principale Ungit](assets/Ungit.png){width=300 height=200}
       
    - Comment l’avez vous installé ?
 
-      Pour pouvoir l'installer il à fallut lire la documentation qui explique l'instalattion. Ungit utilisé npm (Node Package Manager) pour l'installer, c'est un gestionnaire de paquets pour Javascripts, nous avons donc du l'installer sur notre machine virtuelle rien de plus simple "sudo apt install nodejs npm -y" puis on pouvait télécharger Ungit avec cette commande "npm install -g ungit"
+      Pour pouvoir l'installer il à fallut lire la documentation qui explique l'instalattion. Ungit utilisé npm (Node Package Manager) pour l'installer, c'est un gestionnaire de paquets pour Javascripts, nous avons donc du l'installer sur notre machine virtuelle rien de plus simple `sudo apt install nodejs npm -y` puis on pouvait télécharger Ungit avec cette commande `npm install -g ungit`.
 
    - Comparer-le aux outils inclus avec git (et installé précédemment) ainsi qu’avec ce qui serait fait en ligne de commande pure
 
@@ -282,12 +280,11 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
    | **Apprentissage** | Facile à prendre en main | Nécessite d'apprendre les commandes |
 
 
-# 6 Istallatiion de Gitea
+#  Installation de Gitea
 
-## 6.1 À propos de Gitea
+##  À propos de Gitea
 
-   1. Qu'est-ce que Gitea ?
-   - Gitea est un logiciel de dépôts Git open source. Utilisé pour herberger des projets Git (privée/publique)
+s Git (privée/publique)
 
    2. À quels logiciels bien connus dans ce domaine peut-on le comparer (en citer au moins 2) ?
    - On peut comparer Gitea à GitHub où GitLab
@@ -298,12 +295,21 @@ Historiquement, la première version de Debian était **Buzz** *(l'astronaute, v
    4. De quel logiciel Gitea est-il le fork ? Ce logiciel existe-t-il encore ?
    - Le logiciel Gitea est un fork de Gogs un autre logiciel de gestion de dépôts
 
-## 6.2 Mise à jour du binaire du service Gitea
+##  Mise à jour du binaire du service Gitea
 
-   1. Donnez la version que vous avez installé et la commande permettant d’obtenir cette 
+   1. Donnez la version que vous avez installé et la commande permettant d’obtenir cette version ?
 
    - La version de gitea utilisé est 1.23.4 retrouvé a l'aide de la commande :
 
       `gitea --version`
 
    2. Comment faire pour mettre à jour le binaire de votre service sans devoir tout reconfigurer ? 
+
+## Retours de Monsieur
+   - &#9744; redimensionner en markdown les images 
+   - &#9744; modifier le makefile et le readme pour l'installation de pandoc
+   - &#9744; numauto pour les titres 
+   - &#9744; plusieur fichier fusionner par pandoc plutot qu'un seul
+   - &#9745; affichage des liens UNIFORMES
+   - &#9744; ajouter des foot notes
+   - &#9745; citation de commandes
