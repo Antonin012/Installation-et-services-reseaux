@@ -17,7 +17,7 @@ Avant de générer la documentation, assurez-vous que **Pandoc** et ses dépenda
 
 ```bash
 sudo apt update
-sudo apt install -y pandoc texlive texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-lang-french texlive-bibtex-extra biber && echo "✅ Pandoc et toutes les dépendances sont en place."
+sudo apt install -y pandoc texlive && echo "✅ Pandoc et toutes les dépendances sont en place."
 ```
 
 # Génération de la documentation
@@ -51,6 +51,6 @@ pandoc --defaults=config.yaml -o dist/rapport.html
 
 Compiler au format PDF :
 ```bash
-pandoc --defaults=config.yaml -o dist/rapport.html --self-contained --standalone
+pandoc --defaults=config.yaml -o dist/rapport.pdf --self-contained --standalone
 ```
 

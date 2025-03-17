@@ -9,8 +9,6 @@ prerequisites-html: prerequisites
 prerequisites-pdf: prerequisites
 	@echo "🔍 Vérification des dépendances LaTeX"
 	@which pdflatex > /dev/null || (echo "❌ pdflatex n'est pas installé. Installez 'texlive'." ; exit 1)
-	@which xelatex > /dev/null || (echo "❌ XeLaTeX n'est pas installé. Installez 'texlive-xetex'." ; exit 1)
-	@which biber > /dev/null || (echo "❌ Biber n'est pas installé. Installez 'biber'." ; exit 1)
 	@echo "✅ Toutes les dépendances PDF sont en place."
 
 clean:

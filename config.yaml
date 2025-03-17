@@ -1,5 +1,8 @@
 input-files:
-  - src/rapport.md
+  - src/introduction.md
+  - src/debian.md
+  - src/system.md
+  - src/git.md
 metadata: 
   title: Rapport intermédiaire
   subtitle:
